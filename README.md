@@ -40,9 +40,19 @@ The data runs up to 30 September 2026. I treat that date as "today" in every dat
 
 ```
 sql_practice/
+├── data/
+│   ├── branches.csv
+│   ├── staff.csv
+│   ├── members.csv
+│   ├── loan_products.csv
+│   ├── loans.csv
+│   ├── repayments.csv
+│   └── savings_transactions.csv
 ├── umoja_sacco_day_1.sql   # Schema setup and Day 1 solutions
 └── README.md
 ```
+
+The `data/` folder holds one CSV file per table. Each file has a header row and matches its table name.
 
 More scripts will be added as I finish each day.
 
@@ -50,7 +60,7 @@ More scripts will be added as I finish each day.
 
 1. Create a PostgreSQL database.
 2. Run the setup section of `umoja_sacco_day_1.sql`. It creates the schema and the seven tables.
-3. Import the data into each table, in this order: `branches`, `staff`, `members`, `loan_products`, `loans`, `repayments`, `savings_transactions`.
+3. Import each CSV from the `data/` folder into the table with the same name. Use this order: `branches`, `staff`, `members`, `loan_products`, `loans`, `repayments`, `savings_transactions`. Tick the header option in your import tool.
 4. Confirm the row counts: 8, 42, 600, 6, 628, 6,556 and 15,431.
 5. Start each session with:
 
