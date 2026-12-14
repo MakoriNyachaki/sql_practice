@@ -1,0 +1,9 @@
+branch_id,branch_name,town,opened_date,manager_id
+1,Nairobi CBD,Nairobi,2015-03-02,4
+2,Westlands,Nairobi,2017-06-12,10
+3,Mombasa,Mombasa,2016-01-18,15
+4,Kisumu,Kisumu,2016-09-05,20
+5,Nakuru,Nakuru,2018-02-26,25
+6,Eldoret,Eldoret,2019-07-01,30
+7,Nyeri,Nyeri,2021-04-19,35
+8,Thika,Thika,2026-09-01,40

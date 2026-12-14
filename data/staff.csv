@@ -1,0 +1,43 @@
+staff_id,first_name,last_name,role,branch_id,manager_id,hire_date,salary,email
+1,Collins,Owino,Chief Executive Officer,,,2015-01-05,450000,collins.owino@umojasacco.co.ke
+2,Wycliffe,Nyambura,Regional Manager,,1,2016-02-01,250000,wycliffe.nyambura@umojasacco.co.ke
+3,Margaret,Langat,Regional Manager,,1,2015-08-17,250000,margaret.langat@umojasacco.co.ke
+4,Sarah,Moraa,Branch Manager,1,3,2016-01-01,150000,sarah.moraa@umojasacco.co.ke
+5,Eric,Njeri,Loan Officer,1,4,2020-06-22,65000,eric.njeri@umojasacco.co.ke
+6,Michael,Mwangi,Loan Officer,1,4,2018-08-15,72000,michael.mwangi@umojasacco.co.ke
+7,Elizabeth,Barasa,Loan Officer,1,4,2022-07-27,80000,elizabeth.barasa@umojasacco.co.ke
+8,Purity,Njoroge,Teller,1,4,2020-05-11,48000,purity.njoroge@umojasacco.co.ke
+9,Faith,Ndungu,Teller,1,4,2022-03-22,42000,faith.ndungu@umojasacco.co.ke
+10,Joyce,Nekesa,Branch Manager,2,3,2017-06-12,150000,joyce.nekesa@umojasacco.co.ke
+11,Mary,Wairimu,Loan Officer,2,10,2018-10-16,80000,mary.wairimu@umojasacco.co.ke
+12,Faith,Akinyi,Loan Officer,2,10,2020-01-15,72000,faith.akinyi@umojasacco.co.ke
+13,Paul,Owino,Teller,2,10,2024-07-27,48000,paul.owino@umojasacco.co.ke
+14,Damaris,Muriuki,Teller,2,10,2024-09-24,48000,damaris.muriuki@umojasacco.co.ke
+15,Gladys,Maina,Branch Manager,3,3,2016-01-18,150000,gladys.maina@umojasacco.co.ke
+16,Patrick,Nyambura,Loan Officer,3,15,2021-03-01,72000,patrick.nyambura@umojasacco.co.ke
+17,Isaac,Muriuki,Loan Officer,3,15,2022-04-18,65000,isaac.muriuki@umojasacco.co.ke
+18,Lucy,Gitau,Teller,3,15,2019-02-25,48000,lucy.gitau@umojasacco.co.ke
+19,Elizabeth,Gitau,Teller,3,15,2020-07-26,42000,elizabeth.gitau@umojasacco.co.ke
+20,Naomi,Akinyi,Branch Manager,4,2,2016-09-05,150000,naomi.akinyi@umojasacco.co.ke
+21,Margaret,Akinyi,Loan Officer,4,20,2021-10-03,72000,margaret.akinyi@umojasacco.co.ke
+22,Janet,Mutiso,Loan Officer,4,20,2020-06-05,65000,janet.mutiso@umojasacco.co.ke
+23,Kennedy,Simiyu,Teller,4,20,2018-02-07,42000,kennedy.simiyu@umojasacco.co.ke
+24,Damaris,Omondi,Teller,4,20,2023-02-20,48000,damaris.omondi@umojasacco.co.ke
+25,Irene,Jepkosgei,Branch Manager,5,2,2018-02-26,150000,irene.jepkosgei@umojasacco.co.ke
+26,Margaret,Kiplagat,Loan Officer,5,25,2020-10-08,80000,margaret.kiplagat@umojasacco.co.ke
+27,Anthony,Muthoni,Loan Officer,5,25,2021-04-13,80000,anthony.muthoni@umojasacco.co.ke
+28,Michael,Owino,Teller,5,25,2021-09-15,48000,michael.owino@umojasacco.co.ke
+29,Paul,Gitau,Teller,5,25,2021-01-21,48000,paul.gitau@umojasacco.co.ke
+30,Kennedy,Mutiso,Branch Manager,6,2,2019-07-01,150000,kennedy.mutiso@umojasacco.co.ke
+31,Samuel,Maina,Loan Officer,6,30,2022-04-16,72000,samuel.maina@umojasacco.co.ke
+32,James,Mwangi,Loan Officer,6,30,2020-04-25,72000,james.mwangi@umojasacco.co.ke
+33,Brian,Achieng,Teller,6,30,2022-01-10,42000,brian.achieng@umojasacco.co.ke
+34,Elizabeth,Njoroge,Teller,6,30,2022-12-23,42000,elizabeth.njoroge@umojasacco.co.ke
+35,John,Barasa,Branch Manager,7,3,2021-04-19,150000,john.barasa@umojasacco.co.ke
+36,Irene,Mutua,Loan Officer,7,35,2022-12-07,80000,irene.mutua@umojasacco.co.ke
+37,Ruth,Mutua,Loan Officer,7,35,2022-10-29,65000,ruth.mutua@umojasacco.co.ke
+38,Paul,Kiprop,Teller,7,35,2024-08-25,48000,paul.kiprop@umojasacco.co.ke
+39,Sharon,Wambui,Teller,7,35,2022-01-21,48000,sharon.wambui@umojasacco.co.ke
+40,Stephen,Mwangi,Branch Manager,8,3,2026-08-01,150000,stephen.mwangi@umojasacco.co.ke
+41,Eunice,Ochieng,Loan Officer,8,40,2026-09-01,65000,eunice.ochieng@umojasacco.co.ke
+42,Catherine,Njoroge,Teller,8,40,2026-09-01,42000,catherine.njoroge@umojasacco.co.ke
